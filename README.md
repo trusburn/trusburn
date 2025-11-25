@@ -1,5 +1,7 @@
  👋 Hey there Trusburn here!, welcome to my GitHub!
-
+ <a href="https://github.com/trusburn">
+    <img src="https://img.shields.io/badge/-DEVELOPER-000?style=for-the-badge">
+  </a>
  🚀 Frontend Developer | WordPress Developer | Computer Science Student
 
 Hi, I'm Trusburn, a passionate Web Developer from Nigeria.  
