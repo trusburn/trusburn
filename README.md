@@ -1,7 +1,21 @@
  👋 Hey there Trusburn here!, welcome to my GitHub!
- <a href="https://github.com/trusburn">
+
+ <br>
+ <p align="center">
+  <a href="https://github.com/trusburn">
     <img src="https://img.shields.io/badge/-DEVELOPER-000?style=for-the-badge">
   </a>
+  <a href="https://trusburn.infinitychainn.com/">
+    <img src="https://img.shields.io/badge/-PORTFOLIO-blueviolet?style=for-the-badge&logo=google-chrome&logoColor=white">
+  </a>
+  <a href="mailto:trusburn.reverb.web@gmail.com">
+    <img src="https://img.shields.io/badge/-EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+  <a href="https://www.tiktok.com/@trusburn">
+    <img src="https://img.shields.io/badge/-TIKTOK-000?style=for-the-badge&logo=tiktok&logoColor=white">
+  </a>
+</p>
+<br>
  🚀 Frontend Developer | WordPress Developer | Computer Science Student
 
 Hi, I'm Trusburn, a passionate Web Developer from Nigeria.  
