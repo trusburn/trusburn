@@ -74,7 +74,10 @@ Tech: HTML, CSS, JS
 
  🔹 WordPress Project  
 Crypto Platform
-Shopping Platform
+
+<a href="https://github.com/trusburn">
+    <img src="https://img.shields.io/badge/-Shopping Platform-000?style=for-the-badge">
+  </a>
 
 ---
 
