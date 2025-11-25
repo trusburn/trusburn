@@ -73,9 +73,11 @@ Tech: HTML, CSS, JS
 ➡️ https://github.com/trusburn
 
  🔹 WordPress Project  
-Crypto Platform
+<a href="https://healthblog.infinitychainn.com/">
+    <img src="https://img.shields.io/badge/-Crypto Platform-000?style=for-the-badge">
+  </a>
 
-<a href="https://github.com/trusburn">
+<a href="https://shopstore.infinitychainn.com/">
     <img src="https://img.shields.io/badge/-Shopping Platform-000?style=for-the-badge">
   </a>
 
