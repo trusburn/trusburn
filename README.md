@@ -1,16 +1,69 @@
-## Hi there 👋
+ 👋 Hey there Trusburn here!, welcome to my GitHub!
 
-<!--
-**trusburn/trusburn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ 🚀 Frontend Developer | WordPress Developer | Computer Science Student
 
-Here are some ideas to get you started:
+Hi, I'm Trusburn, a passionate Web Developer from Nigeria.  
+I started my coding journey in May 2024 and since then, I’ve been building websites using HTML, CSS, JavaScript**, and WordPress.  
+I love creating clean, user-friendly digital experiences and I’m always learning and growing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+ 👨‍💻 About Me  
+
+- 🎓 Computer Science student at *Cross River State University (CRUTECH)*  
+- 🌱 Currently specializing in HTML, CSS, JavaScript  
+- ⚛️ Preparing to learn React.js and later move into backend development  
+- 🧰 WordPress developer with experience in customizing themes & plugins  
+- 💡 Passionate about building real-world useful projects  
+- 🤝 Open to collaborating on frontend projects, WordPress projects, and JavaScript tools  
+- 🎯 Goal: Become a full-stack developer and build impactful software products  
+- 📧 Reach me: trusburn.reverb.web@gmail.com
+
+---
+
+ 🛠 Tech Stack
+
+Frontend
+- HTML  
+- CSS  
+- JavaScript  
+- Responsive Design  
+
+Tools & Platforms
+- WordPress  
+- Git & GitHub  
+- VS Code  
+
+Learning Next
+- React.js  
+- Node.js (backend)  
+
+---
+
+## 📊 GitHub Stats
+
+> `<Trusburn>` 
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=<trusburn>&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=<trusburn>&layout=compact&theme=tokyonight)
+
+---
+
+ 📌 Featured Projects
+
+ 🔹 **Project Name 
+Short description of your project.  
+Tech: HTML, CSS, JS  
+➡️ https://github.com/trusburn
+
+ 🔹 WordPress Project  
+Crypto Platform
+Shopping Platform
+
+---
+
+ ✨ My Inspiration
+> “Consistency is the fastest path to greatness.”
+
+
