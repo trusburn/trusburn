@@ -67,9 +67,10 @@ Learning Next
 
  📌 Featured Projects
 
- 🔹 **Project Name 
-Short description of your project.  
-Tech: HTML, CSS, JS  
+ 🔹 Skills
+
+Tech: HTML, CSS, JS
+Wordpress
 ➡️ https://github.com/trusburn
 
  🔹 WordPress Project  
